@@ -16,6 +16,8 @@ If you don’t want to save your result just click on “Cancel”.
 
 
 If you want to create your own question, simply click on “Create your own quizz”. A new window will open.
+
+
 ![](https://github.com/buissonvalentin/JavaQuizzProject/blob/master/Sans%20titre1.png)
 
 
@@ -34,7 +36,7 @@ What you should do :
 
 
 What you shouldn’t do : 
-![](https://github.com/buissonvalentin/JavaQuizzProject/blob/master/Sans%20titre3.png)
+![](https://github.com/buissonvalentin/JavaQuizzProject/blob/master/Sans%20titre4.png)
 
 
 It’s the same thing if you want to create a question with multiple correct answer, they each need to match to one of the proposition. 
