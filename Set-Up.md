@@ -1,0 +1,1 @@
+You can use the .sql file to initiate the database.
